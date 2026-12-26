@@ -46,7 +46,6 @@
 
 1. **标注上游来源**：每个开源项目都在 README 明确列出上游项目、许可与用途
 2. **尊重 copyleft**：基于 GPL 系上游的衍生作品同样开源；本项目中的 AGPL 项目，其衍生作品及网络服务须以 AGPL 开源，闭源商用需单独商业授权（见各仓库 COMMERCIAL-LICENSE.md）
-3. **发布必脱敏**：真实客户名称、业务数据与密钥一律替换为虚构演示数据或移除；每次 Push 前执行密钥与 .gitignore 覆盖检查
 
 ---
 
@@ -64,6 +63,6 @@
 
 **Selected Work**: [InCopilot](https://github.com/heaton35/InCopilot) (MIT, AI real-time interview copilot) · [Logistics Operations Analysis System](https://github.com/heaton35/logistics-analysis-system) (AGPL-3.0, pure front-end cost modeling workbench) · XiaoJian Quant Analysis System (in private beta, coming soon) · AI comic-drama "Overtime" & virtual human IPs
 
-**Open-source principles**: upstream sources always credited · GPL-family derivatives stay open source · real client data and secrets are always sanitized before publishing.
+**Open-source principles**: upstream sources always credited · GPL-family derivatives stay open source.
 
 🌐 **[www.simplewaycreative.com](https://www.simplewaycreative.com)** · 📮 [42292220@qq.com](mailto:42292220@qq.com)
