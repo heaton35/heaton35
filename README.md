@@ -1,6 +1,6 @@
 <div align="center">
 
-# 杰哥AI散修 ([@heaton35](https://github.com/heaton35))
+# AI散修杰哥 ([@heaton35](https://github.com/heaton35))
 
 **独立 AI 应用开发者 · SIMPLEWAY 曦微**
 
@@ -57,7 +57,7 @@
 
 ## 🇬🇧 English
 
-**杰哥AI散修** — Independent AI App Developer, founder of SIMPLEWAY. I build practical AI tools grounded in real business scenarios, with a "human-AI co-governance, truly usable" philosophy.
+**AI散修杰哥** — Independent AI App Developer, founder of SIMPLEWAY. I build practical AI tools grounded in real business scenarios, with a "human-AI co-governance, truly usable" philosophy.
 
 **Skills**: Electron/Node.js desktop apps · macOS native development (Core Audio Process Tap) · React front-end engineering · LLM/ASR integration · zero-dependency self-hostable architecture · AI content industrialization
 
