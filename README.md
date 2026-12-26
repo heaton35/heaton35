@@ -31,7 +31,7 @@
 | --- | --- | --- |
 | [面试副驾 InCopilot](https://github.com/heaton35/InCopilot) | AI 实时面试辅助桌面应用；macOS 系统音频只读捕获 + LLM 实时答题，内置本地转发服务 | 开源 · MIT |
 | [物流运营分析系统](https://github.com/heaton35/logistics-analysis-system) | 纯前端 React SPA 的物流运营测算与可视化分析工作台（ECharts + 方案库管理），Cloudflare Pages 一键部署 | 开源 · AGPL-3.0，可申请商业授权 |
-| 小简量化分析系统 | 量化分析工作台 | 暂不对外，仅列名称 |
+| 小简量化分析系统 | 量化分析工作台 | 内测开发中，敬请期待 |
 | AI 漫剧《加班》与虚拟人 IP | 一次孵化、多端变现的 AI 内容工业化实践 | 作品案例见官网 |
 
 ### 🌐 官网与联系
@@ -62,7 +62,7 @@
 
 **Skills**: Electron/Node.js desktop apps · macOS native development (Core Audio Process Tap) · React front-end engineering · LLM/ASR integration · zero-dependency self-hostable architecture · AI content industrialization
 
-**Selected Work**: [InCopilot](https://github.com/heaton35/InCopilot) (MIT, AI real-time interview copilot) · [Logistics Operations Analysis System](https://github.com/heaton35/logistics-analysis-system) (AGPL-3.0, pure front-end cost modeling workbench) · XiaoJian Quant Analysis System (not public) · AI comic-drama "Overtime" & virtual human IPs
+**Selected Work**: [InCopilot](https://github.com/heaton35/InCopilot) (MIT, AI real-time interview copilot) · [Logistics Operations Analysis System](https://github.com/heaton35/logistics-analysis-system) (AGPL-3.0, pure front-end cost modeling workbench) · XiaoJian Quant Analysis System (in private beta, coming soon) · AI comic-drama "Overtime" & virtual human IPs
 
 **Open-source principles**: upstream sources always credited · GPL-family derivatives stay open source · real client data and secrets are always sanitized before publishing.
 
