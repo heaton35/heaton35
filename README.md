@@ -6,7 +6,7 @@
 
 > 从传统行业一线跨界进入 AI 应用开发，专注把真实业务场景打磨成普通人随手可用的 AI 工具，主张「人机共治、真实可用」
 
-🌐 **[www.simplewaycreative.com](https://www.simplewaycreative.com)** · 📮 [280147440@qq.com](mailto:280147440@qq.com)
+🌐 **[www.simplewaycreative.com](https://www.simplewaycreative.com)** · 📮 [42292220@qq.com](mailto:42292220@qq.com)
 
 [中文](#中文) · [English](#english)
 
@@ -38,7 +38,7 @@
 
 **👉 [www.simplewaycreative.com](https://www.simplewaycreative.com)** — 完整作品集、项目案例与开发手记持续更新，定制合作也欢迎从官网联系。
 
-- 邮箱：[280147440@qq.com](mailto:280147440@qq.com)
+- 邮箱：[42292220@qq.com](mailto:42292220@qq.com)
 - GitHub：[@heaton35](https://github.com/heaton35)
 - 商务合作 / 项目交流：邮件标题注明来意，一般 1-2 个工作日回复
 
@@ -66,4 +66,4 @@
 
 **Open-source principles**: upstream sources always credited · GPL-family derivatives stay open source · real client data and secrets are always sanitized before publishing.
 
-🌐 **[www.simplewaycreative.com](https://www.simplewaycreative.com)** · 📮 [280147440@qq.com](mailto:280147440@qq.com)
+🌐 **[www.simplewaycreative.com](https://www.simplewaycreative.com)** · 📮 [42292220@qq.com](mailto:42292220@qq.com)
